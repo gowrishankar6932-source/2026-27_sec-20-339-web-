@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Food Ordering</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        header {
+            background-color: #ff5722;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .offer {
+            background-color: #ffe0b2;
+            padding: 20px;
+            text-align: center;
+            color: #d84315;
+        }
+
+        h2 {
+            text-align: center;
+            color: #e64a19;
+        }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 230px;
+            text-align: center;
+            border-radius: 12px;
+            padding: 15px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #ff5722;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #d84315;
+        }
+
+        .reviews {
+            background-color: #fff0e6;
+            padding: 20px;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media(max-width:600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .card {
+                width: 85%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Foodie's Restaurant</h1>
+    <p>Delicious Food Delivered To Your Door</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#offers">Offers</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="offer" id="offers">
+    <h2>Special Offer!</h2>
+    <h3>Get 20% OFF on Your First Order</h3>
+</section>
+
+<h2 id="menu">Our Food Menu</h2>
+
+<div class="menu">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+        <h3>Cheese Burger</h3>
+        <p>Delicious cheese burger</p>
+        <p class="price">₹120</p>
+        <button onclick="order('Cheese Burger')">Order Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Pizza">
+        <h3>Pizza</h3>
+        <p>Fresh and tasty pizza</p>
+        <p class="price">₹250</p>
+        <button onclick="order('Pizza')">Order Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500" alt="Noodles">
+        <h3>Noodles</h3>
+        <p>Hot and spicy noodles</p>
+        <pclass="price">₹100</p>
+        <button onclick="order('Noodles')">Order Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://img.magnific.com/premium-photo/plate-food-with-noodles-meat-vegetables_1197144-525.jpg?semt=ais_hybrid&w=740&q=80">
+        <h3>Chicken Biryani</h3>
+        <p>Traditional delicious biryani</p>
+        <p class="price">₹180</p>
+        <button onclick="order('Chicken Biryani')">Order Now</button>
+    </div>
+<div class="card">
+       <img src="https://enrichcakes.in/cdn/shop/files/Best_doughnuts_in_Dehradun.png?v=1767622936&width=1024">
+       <h3> donuts </h3>
+       <p>custamized products also their</p>
+       <p class="price">₹100</p>
+       <button onclick="order('donuts')">Order Now</button>
+</div>
+
+<section class="reviews" id="reviews">
+    <h2>Customer Reviews</h2>
+    <p> "Very tasty food and fast delivery!"</p>
+    <p> "Good quality and affordable prices."</p>
+    
+</section><br><br>
+
+<section id="contact" style="text-align:center; padding:20px;">
+    <h2>Contact Us</h2>
+    <p>Restaurant: Foodie's Restaurant</p>
+    <p>Phone: 9876543210</p>
+    <p>Email: foodies@gmail.com</p>
+</section><br><br>
+
+<footer>
+    <p>© 2026 Foodie's Restaurant | All Rights Reserved</p>
+</footer>
+
+<script>
+    function order(food) {
+        alert("Thank you! You selected " + food);
+    }
+</script>
+
+</body>
+</html>
