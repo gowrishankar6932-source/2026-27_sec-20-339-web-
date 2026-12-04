@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthy Food & Nutrition</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f1f8e9;
+        }
+
+        header {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        .hero {
+            background: #c8e6c9;
+            text-align: center;
+            padding: 50px;
+        }
+
+        section {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 230px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #aaa;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        button {
+            background: #2e7d32;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        h2 {
+            color: #2e7d32;
+        }
+
+        </style>
+</head>
+
+<body>
+
+<header>
+    <h1> Healthy Food & Nutrition</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#recipes">Recipes</a>
+        <a href="#tips">Tips</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h2>Eat Healthy, Stay Healthy!</h2>
+    <p>Good food leads to a healthy life.</p>
+    <button onclick="showMessage()">Explore Now</button>
+</div>
+
+<section id="categories">
+    <h2>Food Categories</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3> Vegetables</h3>
+            <p>Fresh and nutritious vegetables.</p>
+        </div>
+
+        <div class="card">
+            <h3> Fruits</h3>
+            <p>Fruits provide vitamins and minerals.</p>
+        </div>
+
+        <div class="card">
+            <h3> Dairy</h3>
+            <p>Milk, curd and other dairy foods.</p>
+        </div>
+
+        <div class="card">
+            <h3> Nuts</h3>
+            <p>Healthy nuts and seeds.</p>
+        </div>
+        <div class="card">
+             <h3> water</h3>
+             <p> must be drink water in every 2hours </p>
+        </div>
+</section>
+
+<section id="recipes">
+    <h2>Healthy Recipes</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500">
+            <h3>Vegetable Salad</h3>
+            <p>Ingredients: Carrot, cucumber, tomato.</p>
+            <p>Calories: Approx. 150 kcal</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=500">
+            <h3>Healthy Breakfast</h3>
+            <p>Ingredients: Oats, fruits, milk.</p>
+            <p>Calories: Approx. 250 kcal</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500">
+            <h3>Vegetable Soup</h3>
+            <p>Ingredients: Vegetables, pepper, salt.</p>
+            <p>Calories: Approx. 120 kcal</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Daily Meal Plan</h2>
+    <p>Breakfast: Idli and milk</p>
+    <p>Lunch: Rice,  hi dal and vegetables</p>
+    <p>Evening: Fruits and nuts</p>
+    <p>Dinner: Chapati and vegetable curry</p>
+</section>
+
+</body>
+</html>
